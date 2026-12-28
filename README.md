@@ -103,12 +103,6 @@ INSTRUCTION.md   инструкция для администратора: об�
 Приложение не требует шага сборки: `frontend/index.html` подключает модули из
 `frontend/js/`. API-адрес задаётся в `frontend/js/config.js`.
 
-## Администрирование и развёртывание
-
-Инструкция по обновлению Worker, работе с D1, управлению семейным доступом,
-Git-командам и публикации на GitHub Pages находится в
-[INSTRUCTION.md](INSTRUCTION.md).
-
 ## Автор
 
 Мария — [github.com/mari-mersi](https://github.com/mari-mersi)
