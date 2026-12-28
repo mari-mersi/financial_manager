@@ -1,0 +1,23 @@
+# Локальное состояние Cloudflare / Wrangler и секреты
+.wrangler/
+**/.wrangler/
+.dev.vars
+**/.dev.vars
+.env
+.env.*
+!.env.example
+node_modules/
+
+# Личные резервные копии финансовых данных — нельзя публиковать в открытом репозитории
+backups/
+*.sqlite
+*.sqlite3
+
+# Локальные файлы с идентификаторами/секретами
+docs/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

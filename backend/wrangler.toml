@@ -1,0 +1,21 @@
+name = "finance-api"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Администратор уже создан, поэтому ADMIN_EMAIL и ADMIN_SETUP_CODE больше не
+# нужны для работы сайта. Если когда-нибудь база будет создана заново и
+# администратора ещё не будет, задайте:
+#
+# [vars]
+# ADMIN_EMAIL = "your-email@example.com"
+#
+# и секрет:
+#   wrangler secret put ADMIN_SETUP_CODE
+#
+# Дополнительные источники для CORS (через запятую):
+# ALLOWED_ORIGINS = "https://your-login.github.io,https://example.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "finance-db"
+database_id = "59139792-4889-4160-a653-49c0df0dbeef"
