@@ -41,8 +41,8 @@ App.calculateSummaryTotals = function calculateSummaryTotals() {
  */
 App.renderSummaryCard = function renderSummaryCard(label, value, valueClass = '', subHtml = '', cardClass = '') {
     return `
+    <div class="label">${label}</div>
     <div class="summary-card ${cardClass}">
-      <div class="label">${label}</div>
       <div class="value ${valueClass}">${value}</div>
       ${subHtml ? `<div class="sub">${subHtml}</div>` : ''}
     </div>

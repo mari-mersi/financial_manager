@@ -1093,34 +1093,34 @@ button.danger:hover {
 .accounts-table-header,
 .account-row {
     display: grid;
-    grid-template-columns: 92px minmax(0, 1fr);
-    gap: 8px;
-    align-items: center;
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 10px;
+    /*align-items: center;*/
 }
 
 .accounts-table-header {
-    margin-bottom: 5px;
+    margin-bottom: 10px;
 }
 
 .accounts-header-type,
 .accounts-header-main {
     display: flex;
     align-items: center;
-    min-height: 30px;
+    min-height: 50px;
     border-radius: 10px;
     color: var(--white);
     font-weight: 700;
+    font-size: 16px;
 }
 
 .accounts-header-type {
     justify-content: center;
     background: var(--navy);
-    font-size: 12px;
 }
 
 .accounts-header-main {
     justify-content: space-between;
-    padding: 0 8px 0 14px;
+    padding: 0 16px 0 14px;
     background: #637180;
     font-size: 13px;
 }
@@ -1128,7 +1128,7 @@ button.danger:hover {
 .accounts-header-right {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 30px;
     margin-left: auto;
 }
 
@@ -1171,7 +1171,7 @@ button.danger:hover {
 .accounts-list {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 10px;
 }
 
 .account-row {
@@ -1181,7 +1181,7 @@ button.danger:hover {
 .account-type-cell {
     display: flex;
     justify-content: center;
-    min-width: 0;
+    min-width: 95px;
 }
 
 .type-chip {
@@ -2308,8 +2308,8 @@ button.danger:hover {
 
     .accounts-table-header,
     .account-row {
-        grid-template-columns: 80px minmax(0, 1fr);
-        gap: 6px;
+        grid-template-columns: 95px minmax(0, 1fr);
+        gap: 10px;
     }
 
     .accounts-header-main {
