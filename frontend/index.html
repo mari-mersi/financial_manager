@@ -493,11 +493,6 @@
                                 <datalist id="customCategories"></datalist>
                             </div>
 
-                            <div class="form-grid single-column" id="singleAccountRow">
-                                <input type="number" id="txAmount" placeholder="Сумма" step="0.01" min="0.01">
-                                <select id="txAccount"></select>
-                            </div>
-
                             <div class="form-grid single-column transfer-row" id="transferRow" style="display: none;">
                                 <label>Откуда (списание)
                                     <select id="txFromAccount"></select>
@@ -515,6 +510,11 @@
 
                             <div class="form-grid single-column">
                                 <input type="text" id="txComment" placeholder="Комментарий" maxlength="100">
+                            </div>
+
+                            <div class="form-grid single-column" id="singleAccountRow">
+                                <input type="number" id="txAmount" placeholder="Сумма" step="0.01" min="0.01">
+                                <select id="txAccount"></select>
                             </div>
 
                             <button id="addTxBtn" class="primary-wide" type="button">Добавить</button>
